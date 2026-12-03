@@ -42,9 +42,9 @@ test/rules_test.dart           11 tests: status at -1, 0, 5, 6; sort A–Z + tie
 2. [x] Start Android emulator (Device Manager), copy in the rest of lib/, `flutter run`
 3. [ ] Walk through each screen's code; commit in stages (≥5 commits, clear messages) and push
 4. [ ] Test everything on the emulator: barcode 3017624010701 (found), 2000000999917 (not found; NOT 1234567890123, that one is OFF's "Test product API"), airplane mode (no connection), restart the app (data persists)
-5. [ ] README.md: name + ID, the 3 rules and how they were derived, framework + why (course's main track,
+5. [x] README.md: name + ID, the 3 rules and how they were derived, framework + why (course's main track,
        hot reload, one codebase), how to run (`flutter pub get`, `flutter run`), how to test (`flutter test`),
        a screenshot of each screen, one improvement (e.g. expiry notifications / camera barcode scan)
-6. [ ] `flutter build apk --release` → build/app/outputs/flutter-apk/app-release.apk → Google Drive, link shared with anyone
+6. [x] `flutter build apk --release` → build/app/outputs/flutter-apk/app-release.apk → Google Drive, link shared with anyone
 7. [ ] Screen recording ≤3 min showing every feature → Drive/YouTube unlisted
 8. [ ] Submit at https://gin528-final-fall-2026.netlify.app/submit.html before 9:30 AM
