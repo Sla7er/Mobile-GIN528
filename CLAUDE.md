@@ -39,9 +39,9 @@ test/rules_test.dart           11 tests: status at -1, 0, 5, 6; sort A–Z + tie
 
 ## Status / remaining steps
 1. [x] Delete widget_test.dart, copy in model/rules/tests → `flutter test` should show +11 passed → commit
-2. [ ] Start Android emulator (Device Manager), copy in the rest of lib/, `flutter run`
+2. [x] Start Android emulator (Device Manager), copy in the rest of lib/, `flutter run`
 3. [ ] Walk through each screen's code; commit in stages (≥5 commits, clear messages) and push
-4. [ ] Test everything on the emulator: barcode 3017624010701 (found), a random barcode (not found), airplane mode (no connection), restart the app (data persists)
+4. [ ] Test everything on the emulator: barcode 3017624010701 (found), 2000000999917 (not found; NOT 1234567890123, that one is OFF's "Test product API"), airplane mode (no connection), restart the app (data persists)
 5. [ ] README.md: name + ID, the 3 rules and how they were derived, framework + why (course's main track,
        hot reload, one codebase), how to run (`flutter pub get`, `flutter run`), how to test (`flutter test`),
        a screenshot of each screen, one improvement (e.g. expiry notifications / camera barcode scan)
